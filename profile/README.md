@@ -4,14 +4,14 @@ GitHub Organization Profile
 https://github.com/open-engineering-efficiency
 -->
 
-<p align="center">
-  <img src="../assets/hero-banner.png" alt="Open Engineering Efficiency" width="100%">
-</p>
-
 <h1 align="center">Open Engineering Efficiency</h1>
 
 <p align="center">
   <strong>From repetitive development to cumulative engineering value.</strong>
+</p>
+
+<p align="center">
+  <img src="../assets/hero-banner.png" alt="Open Engineering Efficiency" width="100%">
 </p>
 
 <p align="center">
